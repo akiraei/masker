@@ -1,0 +1,98 @@
+@import 'tailwindcss';
+
+.markdown {
+	font-size: 1rem;
+	line-height: 0.8rem;
+	color: #1f2937; /* Tailwind's gray-800 */
+	word-break: break-word;
+	white-space: pre-wrap;
+}
+
+.markdown h1 {
+	font-size: 2rem;
+	font-weight: 700;
+	margin-top: 2rem;
+	margin-bottom: 1rem;
+}
+
+.markdown h2 {
+	font-size: 1.5rem;
+	font-weight: 600;
+	margin-top: 1.5rem;
+	margin-bottom: 1rem;
+}
+
+.markdown h3 {
+	font-size: 1.25rem;
+	font-weight: 600;
+	margin-top: 1.25rem;
+	margin-bottom: 0.75rem;
+}
+
+.markdown p {
+	margin-bottom: 1rem;
+}
+
+.markdown ul,
+.markdown ol {
+	margin-bottom: 1rem;
+	padding-left: 1.5rem;
+}
+
+.markdown ul {
+	list-style-type: disc;
+}
+
+.markdown ol {
+	list-style-type: decimal;
+}
+
+.markdown li {
+	margin-bottom: 0.5rem;
+}
+
+.markdown strong {
+	font-weight: 600;
+}
+
+.markdown em {
+	font-style: italic;
+}
+
+.markdown a {
+	color: #2563eb; /* Tailwind's blue-600 */
+	text-decoration: underline;
+}
+
+.markdown blockquote {
+	margin: 1rem 0;
+	padding-left: 1rem;
+	border-left: 4px solid #e5e7eb; /* gray-200 */
+	color: #6b7280; /* gray-500 */
+	font-style: italic;
+}
+
+.markdown code {
+	background-color: #f3f4f6; /* gray-100 */
+	padding: 0.2rem 0.4rem;
+	border-radius: 0.25rem;
+	font-family: monospace;
+	font-size: 0.875rem;
+}
+
+.markdown pre {
+	background-color: #1f2937; /* gray-800 */
+	color: #f9fafb; /* gray-50 */
+	padding: 1rem;
+	overflow-x: auto;
+	border-radius: 0.5rem;
+	font-family: monospace;
+	font-size: 0.875rem;
+	margin-bottom: 1.5rem;
+}
+
+.markdown hr {
+	border: none;
+	border-top: 1px solid #e5e7eb;
+	margin: 2rem 0;
+}

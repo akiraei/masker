@@ -1,0 +1,28 @@
+
+# ───────────── web builder ─────────────
+FROM node:20 AS web-builder
+
+WORKDIR /app
+
+# 루트 context 기준에서 복사 (context: .)
+COPY client/package*.json ./
+COPY client/types ./types
+COPY client/web ./web
+RUN npm install
+
+WORKDIR /app/types
+RUN npm install
+RUN npm run build 
+
+WORKDIR /app/web
+RUN npm install
+RUN npm run build
+
+# ───────────── nginx 최종 이미지 ─────────────
+FROM nginx:latest
+
+# default.conf 경로 수정
+COPY nginx/default.conf /etc/nginx/conf.d/default.conf
+
+# 빌드 결과 포함
+COPY --from=web-builder /app/web/build /usr/share/nginx/html
